@@ -16,4 +16,5 @@ Download the latest version [`AutoDOSBox-win32.zip`](https://github.com/Juve-yes
 
 ```
 In case of errors with Dos.exe, you can run Dos.bat
+The files to be assembled must be inside the projects folder
 ```
