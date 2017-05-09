@@ -20,6 +20,7 @@ The folder structure should be
 
 ```
 ## Mac
+To convert the script into an application, use [Platypus](https://sveinbjorn.org/platypus)
 ```
 .
 |-- AutoDOSBox.app
@@ -40,4 +41,5 @@ The folder structure should be
 |-- Projects
 |   |-- helo.asm
 |-- ml.bat
+|-- AutoDOSBox.sh
 ```
